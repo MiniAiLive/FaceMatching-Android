@@ -1,4 +1,0 @@
-<!-- res/xml/provider_paths.xml -->
-<paths>
-    <external-files-path name="my_images" path="Pictures" />
-</paths>
